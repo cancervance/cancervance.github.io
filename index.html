@@ -8,6 +8,12 @@
 <link rel="canonical" href="https://caremedcn.com/">
 <link rel="me" href="https://caremedcn.com/">
 <link rel="me" href="https://github.com/cancervance">
+<link rel="alternate" hreflang="en" href="https://cancervance.github.io/">
+<link rel="alternate" hreflang="de" href="https://cancervance.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://cancervance.github.io/es/">
+<link rel="alternate" hreflang="ru" href="https://cancervance.github.io/ru/">
+<link rel="alternate" hreflang="ar" href="https://cancervance.github.io/ar/">
+<link rel="alternate" hreflang="x-default" href="https://cancervance.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="New Cancer Therapies in China | Care Medical China">
 <meta property="og:description" content="Immunotherapy, CAR-T, targeted therapy, proton and heavy-ion radiation, clinical trials — what is available in China and how to reach it.">
@@ -74,6 +80,18 @@ h2{font-size:26px;color:var(--navy);margin:0 0 10px;line-height:1.25}
 footer.site{background:var(--navy);color:#c9d6e6;padding:26px 0;font-size:13px}
 footer.site a{color:#fff;text-decoration:none}
 footer.site .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+.langs{display:flex;gap:9px;align-items:center;font-size:12px;margin-left:14px;flex:0 0 auto}
+.langs a{text-decoration:none;color:var(--muted);font-weight:700;letter-spacing:.4px}
+.langs a[aria-current="true"]{color:var(--accent)}
+.langs a:hover{color:var(--navy);text-decoration:underline}
+nav.site a{margin-left:14px}
+[dir="rtl"] .guideband{border-left:0;border-right:4px solid var(--accent)}
+[dir="rtl"] .brand{direction:ltr}
+[dir="rtl"] .langs{direction:ltr}
+[lang="ar"] body{font-family:"Geeza Pro",-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.85}
+@media(max-width:980px){nav.site a{margin-left:10px}.langs{margin-left:8px}}
+
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:1fr}}
 @media(max-width:640px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero h1{font-size:29px}nav.site{display:none}.btn.ghost{margin:10px 0 0}}
 </style>
@@ -92,7 +110,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space
       <a href="#how">How it works</a>
       <a href="#questions">Questions</a>
       <a href="https://caremedcn.com/contact/">Contact</a>
-    </nav>
+    </nav><span class="langs" aria-label="Language"><a href="/" aria-current="true">EN</a><span aria-hidden="true">·</span><a href="/de/">DE</a><span aria-hidden="true">·</span><a href="/es/">ES</a><span aria-hidden="true">·</span><a href="/ru/">RU</a><span aria-hidden="true">·</span><a href="/ar/">العربية</a></span>
   </div>
 </header>
 
@@ -256,7 +274,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space
 <footer class="site">
   <div class="wrap">
     <span>© 2026 Care Medical China · Future Medicine Inc</span>
-    <span><a href="https://caremedcn.com/">caremedcn.com</a> · <a href="treatments.html">Treatment guide</a> · <a href="https://github.com/cancervance">GitHub</a> · <a href="mailto:caremedical.china@gmail.com">caremedical.china@gmail.com</a></span>
+    <span><span class="langs" aria-label="Language"><a href="/" aria-current="true">EN</a><span aria-hidden="true">·</span><a href="/de/">DE</a><span aria-hidden="true">·</span><a href="/es/">ES</a><span aria-hidden="true">·</span><a href="/ru/">RU</a><span aria-hidden="true">·</span><a href="/ar/">العربية</a></span> &nbsp;·&nbsp; <a href="https://caremedcn.com/">caremedcn.com</a> · <a href="treatments.html">Treatment guide</a> · <a href="https://github.com/cancervance">GitHub</a> · <a href="mailto:caremedical.china@gmail.com">caremedical.china@gmail.com</a></span>
   </div>
 </footer>
 
